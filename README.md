@@ -32,6 +32,7 @@ Structured repository of LeetCode DSA solutions showcasing consistency, problem-
 | [0160-intersection-of-two-linked-lists](https://github.com/gaurishri123/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/gaurishri123/LeetCode/tree/master/0169-majority-element) |
 | [0904-fruit-into-baskets](https://github.com/gaurishri123/LeetCode/tree/master/0904-fruit-into-baskets) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/gaurishri123/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/gaurishri123/LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## String
 |  |
@@ -41,6 +42,7 @@ Structured repository of LeetCode DSA solutions showcasing consistency, problem-
 | [0013-roman-to-integer](https://github.com/gaurishri123/LeetCode/tree/master/0013-roman-to-integer) |
 | [0151-reverse-words-in-a-string](https://github.com/gaurishri123/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0678-valid-parenthesis-string](https://github.com/gaurishri123/LeetCode/tree/master/0678-valid-parenthesis-string) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/gaurishri123/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/gaurishri123/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/gaurishri123/LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Stack
@@ -156,6 +158,7 @@ Structured repository of LeetCode DSA solutions showcasing consistency, problem-
 | [0003-longest-substring-without-repeating-characters](https://github.com/gaurishri123/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0904-fruit-into-baskets](https://github.com/gaurishri123/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/gaurishri123/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
+| [1358-number-of-substrings-containing-all-three-characters](https://github.com/gaurishri123/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/gaurishri123/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Binary Search
 |  |
