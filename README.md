@@ -56,6 +56,7 @@ Structured repository of LeetCode DSA solutions showcasing consistency, problem-
 ## Stack
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/gaurishri123/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/gaurishri123/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/gaurishri123/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/gaurishri123/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -180,4 +181,12 @@ Structured repository of LeetCode DSA solutions showcasing consistency, problem-
 |  |
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/gaurishri123/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
+## Design
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/gaurishri123/LeetCode/tree/master/0232-implement-queue-using-stacks) |
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/gaurishri123/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
