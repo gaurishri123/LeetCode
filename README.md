@@ -58,6 +58,7 @@ Structured repository of LeetCode DSA solutions showcasing consistency, problem-
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/gaurishri123/LeetCode/tree/master/0020-valid-parentheses) |
+| [0155-min-stack](https://github.com/gaurishri123/LeetCode/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/gaurishri123/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/gaurishri123/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/gaurishri123/LeetCode/tree/master/0678-valid-parenthesis-string) |
@@ -187,6 +188,7 @@ Structured repository of LeetCode DSA solutions showcasing consistency, problem-
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/gaurishri123/LeetCode/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/gaurishri123/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 ## Queue
 |  |
