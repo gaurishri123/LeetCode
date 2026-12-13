@@ -16,6 +16,7 @@ Structured repository of LeetCode DSA solutions showcasing consistency, problem-
 | [0189-rotate-array](https://github.com/gaurishri123/LeetCode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/gaurishri123/LeetCode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/gaurishri123/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [0496-next-greater-element-i](https://github.com/gaurishri123/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/gaurishri123/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/gaurishri123/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/gaurishri123/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
@@ -35,6 +36,7 @@ Structured repository of LeetCode DSA solutions showcasing consistency, problem-
 | [0142-linked-list-cycle-ii](https://github.com/gaurishri123/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/gaurishri123/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/gaurishri123/LeetCode/tree/master/0169-majority-element) |
+| [0496-next-greater-element-i](https://github.com/gaurishri123/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/gaurishri123/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/gaurishri123/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/gaurishri123/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
@@ -61,6 +63,7 @@ Structured repository of LeetCode DSA solutions showcasing consistency, problem-
 | [0155-min-stack](https://github.com/gaurishri123/LeetCode/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/gaurishri123/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/gaurishri123/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/gaurishri123/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/gaurishri123/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/gaurishri123/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Math
@@ -194,4 +197,8 @@ Structured repository of LeetCode DSA solutions showcasing consistency, problem-
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/gaurishri123/LeetCode/tree/master/0232-implement-queue-using-stacks) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/gaurishri123/LeetCode/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
