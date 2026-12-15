@@ -2,26 +2,16 @@ class Solution {
 public:
     vector<int> nextGreaterElements(vector<int>& nums) {
         int n=nums.size();
-        vector<int> ans(n,-1);
+        vector<int> nge(n,-1);
         for(int i=0; i<n; i++){
-            bool found=false;
-            for(int j=i+1; j<n; j++){
-                if(nums[j]>nums[i]){
-                    ans[i]=nums[j];
-                    found=true;
+            for(int j=i+1; j<=i+n-1; j++){
+                int ind=j%n;
+                if(nums[ind]>nums[i]){
+                    nge[i]=nums[ind];
                     break;
                 }
             }
-            if(found==false){
-                for(int j=0; j<i; j++){
-                    if(nums[j]>nums[i]){
-                       ans[i]=nums[j];
-                        break; 
-                    }
-                    
-                }
-            }
         }
-        return ans;
+        return nge;
     }
 };
