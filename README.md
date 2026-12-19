@@ -19,6 +19,7 @@ Structured repository of LeetCode DSA solutions showcasing consistency, problem-
 | [0485-max-consecutive-ones](https://github.com/gaurishri123/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/gaurishri123/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/gaurishri123/LeetCode/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/gaurishri123/LeetCode/tree/master/0735-asteroid-collision) |
 | [0904-fruit-into-baskets](https://github.com/gaurishri123/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/gaurishri123/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/gaurishri123/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
@@ -69,6 +70,7 @@ Structured repository of LeetCode DSA solutions showcasing consistency, problem-
 | [0496-next-greater-element-i](https://github.com/gaurishri123/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/gaurishri123/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/gaurishri123/LeetCode/tree/master/0678-valid-parenthesis-string) |
+| [0735-asteroid-collision](https://github.com/gaurishri123/LeetCode/tree/master/0735-asteroid-collision) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/gaurishri123/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Math
 |  |
@@ -136,6 +138,7 @@ Structured repository of LeetCode DSA solutions showcasing consistency, problem-
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/gaurishri123/LeetCode/tree/master/0735-asteroid-collision) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/gaurishri123/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Recursion
 |  |
