@@ -12,6 +12,7 @@ Structured repository of LeetCode DSA solutions showcasing consistency, problem-
 | [0042-trapping-rain-water](https://github.com/gaurishri123/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/gaurishri123/LeetCode/tree/master/0045-jump-game-ii) |
 | [0075-sort-colors](https://github.com/gaurishri123/LeetCode/tree/master/0075-sort-colors) |
+| [0084-largest-rectangle-in-histogram](https://github.com/gaurishri123/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0135-candy](https://github.com/gaurishri123/LeetCode/tree/master/0135-candy) |
 | [0169-majority-element](https://github.com/gaurishri123/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/gaurishri123/LeetCode/tree/master/0189-rotate-array) |
@@ -64,6 +65,7 @@ Structured repository of LeetCode DSA solutions showcasing consistency, problem-
 | ------- |
 | [0020-valid-parentheses](https://github.com/gaurishri123/LeetCode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/gaurishri123/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/gaurishri123/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0155-min-stack](https://github.com/gaurishri123/LeetCode/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/gaurishri123/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/gaurishri123/LeetCode/tree/master/0234-palindrome-linked-list) |
@@ -210,6 +212,11 @@ Structured repository of LeetCode DSA solutions showcasing consistency, problem-
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/gaurishri123/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/gaurishri123/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/gaurishri123/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/gaurishri123/LeetCode/tree/master/0503-next-greater-element-ii) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/gaurishri123/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
