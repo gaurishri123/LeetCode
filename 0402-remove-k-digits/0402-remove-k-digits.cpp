@@ -26,6 +26,8 @@ public:
         }
         
         reverse(result.begin(), result.end());
+
+        //this modification is for the test case "10"
         int i=0;
         while(i<result.size() && result[i]=='0'){
             i++;
